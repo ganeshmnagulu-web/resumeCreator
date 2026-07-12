@@ -1,0 +1,15 @@
+.typing {
+  display: inline-flex;
+  align-items: baseline;
+  font-family: "JetBrains Mono", monospace;
+  font-weight: 600;
+}
+.typing__text {
+  font-family: inherit;
+}
+.typing__cursor {
+  margin-left: 2px;
+  color: var(--primary);
+  animation: blink 0.9s infinite;
+  font-weight: 400;
+}

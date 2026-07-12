@@ -1,0 +1,87 @@
+.timeline {
+  position: relative;
+  padding-left: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 12px;
+  width: 2px;
+  background: linear-gradient(180deg, var(--primary), var(--accent-2), transparent);
+  border-radius: 2px;
+  opacity: 0.6;
+}
+.timeline__item {
+  position: relative;
+}
+.timeline__dot {
+  position: absolute;
+  left: -2.35rem;
+  top: 1.4rem;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--gradient);
+  border: 3px solid var(--bg);
+  box-shadow: 0 0 0 3px var(--primary-soft);
+  animation: pulse-ring 2.4s infinite;
+}
+.timeline__card {
+  padding: 1.5rem 1.75rem;
+}
+.timeline__card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.15rem;
+}
+.timeline__subtitle {
+  font-size: 0.92rem;
+  color: var(--text);
+  margin-bottom: 0.25rem;
+  font-weight: 500;
+}
+.timeline__meta {
+  font-size: 0.78rem;
+  color: var(--primary);
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.05em;
+}
+.timeline__card > p {
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+}
+.timeline__card .chip {
+  margin-bottom: 0.5rem;
+}
+.timeline__bullets {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding-left: 1rem;
+}
+.timeline__bullets li {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  position: relative;
+  padding-left: 1rem;
+}
+.timeline__bullets li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+}
+
+@media (max-width: 560px) {
+  .timeline {
+    padding-left: 1.75rem;
+  }
+  .timeline__dot {
+    left: -1.65rem;
+  }
+}

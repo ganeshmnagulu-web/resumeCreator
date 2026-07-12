@@ -1,0 +1,41 @@
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+.loader__logo-mark {
+  width: 72px;
+  height: 72px;
+  border-radius: 20px;
+  display: grid;
+  place-items: center;
+  background: var(--gradient);
+  color: #fff;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 800;
+  font-size: 2rem;
+  box-shadow: var(--shadow-lg), var(--shadow-glow);
+  animation: float 2s ease-in-out infinite;
+}
+.loader__bar {
+  height: 3px;
+  background: var(--gradient);
+  border-radius: 999px;
+  max-width: 220px;
+}
+.loader__text {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  letter-spacing: 0.1em;
+}
+.loader__dots {
+  display: inline-block;
+  animation: blink 1s infinite;
+}

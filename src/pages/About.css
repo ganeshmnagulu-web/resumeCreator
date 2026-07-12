@@ -1,0 +1,84 @@
+.about__hero {
+  padding-top: calc(var(--nav-h) + 3rem);
+}
+.about__info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  margin-top: 3rem;
+}
+.about__info-card {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.about__info-icon {
+  font-size: 1.35rem;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+.about__info-lbl {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+.about__info-val {
+  font-size: 1rem;
+  color: var(--text);
+  font-weight: 500;
+  word-break: break-word;
+}
+a.about__info-val:hover {
+  color: var(--primary);
+}
+
+.about__two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+.about__panel {
+  padding: 2rem;
+}
+.about__panel-head {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+.about__panel-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--primary-soft);
+  color: var(--primary);
+  display: grid;
+  place-items: center;
+  font-size: 1.15rem;
+}
+.about__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.about__chips .chip {
+  padding: 0.5rem 0.9rem;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 900px) {
+  .about__info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .about__two-col {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 560px) {
+  .about__info-grid {
+    grid-template-columns: 1fr;
+  }
+}

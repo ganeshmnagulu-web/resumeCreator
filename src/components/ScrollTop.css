@@ -1,0 +1,28 @@
+.scroll-top {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--gradient);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 1.15rem;
+  box-shadow: var(--shadow-lg), var(--shadow-glow);
+  z-index: 90;
+  transition: box-shadow 0.3s;
+}
+.scroll-top:hover {
+  box-shadow: var(--shadow-lg), 0 0 60px rgba(99, 102, 241, 0.55);
+}
+
+@media (max-width: 640px) {
+  .scroll-top {
+    bottom: 1rem;
+    right: 1rem;
+    width: 44px;
+    height: 44px;
+  }
+}
